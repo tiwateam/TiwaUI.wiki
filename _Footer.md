@@ -1,0 +1,1 @@
+**All intellectual and material rights of this framework belong to Tiwa team**
